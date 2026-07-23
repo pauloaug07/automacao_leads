@@ -44,16 +44,6 @@ O fluxo da aplicação funciona da seguinte forma:
 
 ---
 
-## Estrutura do projeto
-Challenge-Zubale/
-│
-├── app.py # Interface gráfica da aplicação
-├── automacao.py # Lógica principal da automação
-├── requirements.txt # Dependências do projeto
-├── entrada/ # Planilhas utilizadas como entrada
-├── saida/ # Arquivos gerados pela automação
-└── README.md
-
 ## Exemplo de saída
 
 A aplicação gera uma planilha Excel contendo:
