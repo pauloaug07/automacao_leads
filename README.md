@@ -57,3 +57,69 @@ A aplicação gera uma planilha Excel contendo:
 Além disso, é criado um arquivo de texto contendo um resumo diário dos principais dados.
 
 ---
+
+## Estrutura do projeto
+
+```text
+automacao_leads/
+│
+├── app.py                    # Interface gráfica da aplicação
+├── automacao.py              # Lógica de consolidação e análise dos dados
+├── requirements.txt          # Dependências do projeto
+├── README.md
+│
+├── entrada/
+│   ├── Planilha_Entrada_1.xlsx
+│   ├── Planilha_Entrada_2.xlsx
+│   └── Planilha_Entrada_3.xlsx
+│
+└── saida/
+    ├── Consolidado.xlsx
+    └── Resumo_Email.txt
+```
+
+---
+
+## Como executar
+
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/pauloaug07/automacao_leads.git
+```
+
+### 2. Acesse a pasta do projeto
+
+```bash
+cd automacao_leads
+```
+
+### 3. (Opcional) Crie um ambiente virtual
+
+**Windows**
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 4. Instale as dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Execute a aplicação
+
+```bash
+python app.py
+```
+
+Após iniciar a aplicação, basta selecionar as planilhas desejadas e executar a automação.
