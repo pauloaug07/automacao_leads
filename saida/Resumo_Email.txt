@@ -1,0 +1,48 @@
+RELATÓRIO DIÁRIO DE LEADS
+
+Total de Leads: 24
+
+Leads por cidade e data
+               Cidade Data de geração  Quantidade
+              Diadema      23/07/2026           3
+                 Mauá      22/07/2026           1
+                 Mauá      23/07/2026           2
+                 Mauá      24/07/2026           2
+       Ribeirão Pires      22/07/2026           1
+       Ribeirão Pires      24/07/2026           1
+  Rio Grande da Serra      24/07/2026           1
+          Santo André      21/07/2026           3
+          Santo André      22/07/2026           1
+          Santo André      23/07/2026           2
+          Santo André      24/07/2026           1
+São Bernardo do Campo      21/07/2026           1
+São Bernardo do Campo      22/07/2026           1
+São Bernardo do Campo      24/07/2026           1
+   São Caetano do Sul      22/07/2026           1
+   São Caetano do Sul      23/07/2026           1
+   São Caetano do Sul      24/07/2026           1
+
+Leads por cidade
+               Cidade  Quantidade
+          Santo André           7
+                 Mauá           5
+              Diadema           3
+   São Caetano do Sul           3
+São Bernardo do Campo           3
+       Ribeirão Pires           2
+  Rio Grande da Serra           1
+
+Leads por data
+Data de geração  Quantidade
+     21/07/2026           4
+     22/07/2026           5
+     23/07/2026           8
+     24/07/2026           7
+
+Leads por canal
+     Canal  Quantidade
+Google Ads           8
+ Instagram           8
+  Orgânico           8
+
+Este relatório foi gerado automaticamente.
